@@ -1,5 +1,5 @@
 # Functional Requirements
-**## System Requirement **
+##** System Requirement **
 1. SR_01 The system must notify the users when there is a train delay
 2. SR_02 The system must be able to process ticket sales
 3. SR_03 The system must send sms's to monthly ticket purchasers train timetable
