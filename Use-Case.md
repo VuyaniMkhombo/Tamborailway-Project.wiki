@@ -10,7 +10,7 @@ Administrator
 
 Scheduling System
 ***
-[Use case diagram](https://github.com/VuyaniMkhombo/Tamborailway-Project/blob/master/Diagrams/Use%20Case.pdf)
+[Use case ](https://github.com/VuyaniMkhombo/Tamborailway-Project/blob/master/Diagrams/Use%20Case.pdf)
 
 [Process flow](https://github.com/VuyaniMkhombo/Tamborailway-Project/blob/master/Diagrams/Process%20flow.pdf)
 
