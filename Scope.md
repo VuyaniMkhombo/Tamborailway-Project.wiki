@@ -9,7 +9,13 @@ Technology stack
 This section will focus on the set of languages, frameworks and database management system that will empower the web application.
 
 Front-end: HTML, CSS
+***
+
 Back-end: PHP, JavaScript
+***
+
 Database: MySQL
+***
+
 
 These languages have been chosen very wisely as they will bring out usability and functionality in this web application.
